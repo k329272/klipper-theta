@@ -1,6 +1,3 @@
-# Rigid table coordinate transform for a three- or four-support tilting bed.
-# Copyright (C) 2026  OpenAI
-# This file may be distributed under the terms of the GNU GPLv3 license.
 import logging, math
 
 import chelper
@@ -70,7 +67,7 @@ class RCTP:
         for axis in self.axes:
             self.toolhead.add_extra_axis(axis, 0.)
     def setup_rail(self, rail, types):
-        """Install transformed solvers. `types` maps each rail motor to a mode."""
+        "Install transformed solvers. `types` maps rail motors to a modes."
         steppers = rail.get_steppers()
         if len(types) != len(steppers):
             raise self.config.error(

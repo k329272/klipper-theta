@@ -13,7 +13,7 @@ four-support tilting bed by adding an `[rctp]` section. The `[stepper_z]`
 rail must contain three or four motors, named consecutively from
 `stepper_z` through `stepper_z2` or `stepper_z3`. The coordinates are
 paired with those motors in that order. Axes `A` and `B` set bed tilt
-by calculating for the plane the bed should be at, and moving the 
+by calculating for the plane the bed should be at, and moving the
 motors to match.
 
 ```ini
@@ -27,7 +27,7 @@ max_tilt: 30
 ```
 
 The solver applies an X rotation with matrix `R_x(A) R_y(B)`, then constrains
-the bed tilt using `max_tilt`. 
+the bed tilt using `max_tilt`.
 
 Bed tramming is still supported, used to find individual motor offsets.
 
